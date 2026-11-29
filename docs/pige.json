@@ -1,6 +1,6 @@
 {
  "version": 2,
- "maj": "2026-11-29T13:59:31.040801+00:00",
+ "maj": "2026-11-29T21:40:39.205495+00:00",
  "communes": [
   "Monteux",
   "Althen-des-Paluds",
@@ -12,6 +12,50 @@
   "Sarrians"
  ],
  "annonces": [
+  {
+   "source": "SeLoger",
+   "type": "Autre",
+   "titre": "UN BIEN, DEUX ESPACES, UNE MULTITUDE DE POSSIBILIT...",
+   "prix": 395000,
+   "prix_m2": 2821,
+   "pieces": 7,
+   "chambres": null,
+   "surface": 140,
+   "terrain": 1500,
+   "ville": "Carpentras",
+   "cp": "84200",
+   "quartier": "",
+   "exclusivite": false,
+   "vendeur": "",
+   "lien": "https://www.seloger.com/annonce/achat/provence-alpes-cote-d-azur/vaucluse-84/carpentras-84200/262GH78ZKK1P?utm_source=crm-b2c&utm_medium=email&utm_campaign=ali_seeker_sl_b2c_emailing_relaxed-alertwl-buy_x_x_france_x_x_x_fr_x_email_x_x&utm_content=adbutton&utm_term=1_1",
+   "recu_le": "2026-11-29T16:56:41+00:00",
+   "id": "p-2741331eef854c",
+   "photo": "https://cdnihddipa.cloudimg.io/b/3/e/1/b3e1093e-67c2-42ae-8953-79ab15f264d9.jpg?ci_seal=9668f53a8c5ef6b28d1284cbf0fde711a6392adc&h=400&w=540",
+   "zone": false,
+   "vu_le": "2026-11-29T21:40:39.205143+00:00"
+  },
+  {
+   "source": "Bien'ici",
+   "type": "Maison",
+   "titre": "Maison 7 pièces 155 m²",
+   "prix": 362000,
+   "prix_m2": 2335,
+   "pieces": 7,
+   "chambres": null,
+   "surface": 155,
+   "terrain": null,
+   "ville": "Sarrians",
+   "cp": "84260",
+   "quartier": "",
+   "exclusivite": true,
+   "vendeur": "",
+   "lien": "https://link.bienici.com/lnk/AWoAAKvtB8cAAc28NfgAAQfGmrUAARpdxNUAAAAAAAfAswBrDDgFGcDGaZxkRoe-CI_8hHPP_gAHYd4/7/e_xiNXdFmR-BAVcKxNLUXQ/aHR0cHM6Ly93d3cuYmllbmljaS5jb20vYW5ub25jZS9hZzEzMzg2MS01NjM2NDE4MDU_ZnJvbVNhdmVkU2VhcmNoSWQ9ZDRiZWZiNTE1ZjllYjA5MWJkZWVjOWQ0ZDYzMTc3YmQ0YmJiYmMzYTkwZWVkMTVmYjY0YjVjMzBkOTgwY2ZlZiZhdF9jYW5hbD1DUk0mYXRfbWVkaXVtPWFsZXJ0ZXMmYXRfY2FtcGFpZ249c2VhcmNoX2FsZXJ0JmF0X2xpbms9Vm9pcl9Bbm5vbmNlJmF0X2lkX2NvbXB0ZT02OGUzZDg0OWYzNWVmZTAwYmViYmI3NzcmYXRfdHlwZV9lbWFpbGluZz1lbWFpbF9hdXRvJmF0X3ZhcmlhbnQ9bmV3X2Rlc2lnbiZzaWduZWRSZWNpcGllbnQ9ZXlKaGJHY2lPaUpJVXpJMU5pSXNJblI1Y0NJNklrcFhWQ0o5LmV5SmxiV0ZwYkNJNkltaDFaMjlzWVd4aGJtUmxMbk50YVVCbmJXRnBiQzVqYjIwaUxDSnBZWFFpT2pFM09UVTVOakk0T0RSOS5MVGF3aHVZRjE3cU1vMlZzQzB5ejJONDk5RUNwMDd1YmhYc01vQnNPb21J",
+   "recu_le": "2026-11-29T14:34:44+00:00",
+   "id": "p-3c63d7e7cd8f06",
+   "photo": "https://file.bienici.com/photo/ag133861-563641805_photos.ubiflow.net_133861_563641805_photos_1.jpg_INSOON_EB_5512801818_20261129145048?width=200&height=160&fit=cover",
+   "zone": true,
+   "vu_le": "2026-11-29T21:40:39.205115+00:00"
+  },
   {
    "source": "Bien'ici",
    "type": "Maison",
