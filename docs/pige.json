@@ -1,6 +1,6 @@
 {
  "version": 2,
- "maj": "2026-11-29T21:40:39.205495+00:00",
+ "maj": "2026-11-30T16:37:59.529426+00:00",
  "communes": [
   "Monteux",
   "Althen-des-Paluds",
@@ -12,6 +12,50 @@
   "Sarrians"
  ],
  "annonces": [
+  {
+   "source": "Bien'ici",
+   "type": "Appartement",
+   "titre": "Appartement 2 pièces 44 m²",
+   "prix": 145000,
+   "prix_m2": 3295,
+   "pieces": 2,
+   "chambres": null,
+   "surface": 44,
+   "terrain": null,
+   "ville": "Monteux",
+   "cp": "84170",
+   "quartier": "",
+   "exclusivite": true,
+   "vendeur": "",
+   "lien": "https://link.bienici.com/lnk/AVkAAKkchfYAAc28NfgAAQfGmrUAARpdxNUAAAAAAAfAswBrDZpJ9Uf5p5e6S1yS6zwMD_l5IwAHYd4/7/xq_M_fia4OEt4NRhyHeh9A/aHR0cHM6Ly93d3cuYmllbmljaS5jb20vYW5ub25jZS9hZzg0MTYyNC01NjM4NzczMzU_ZnJvbVNhdmVkU2VhcmNoSWQ9ODJlOTIzZGQwMDZiYjBjYzcyNTYzZGJkNzkwMTAwNjhmNTE5MjdmMWM4MDZhYmY4NGZlM2I5NzU5ZWE2ZDllNCZhdF9jYW5hbD1DUk0mYXRfbWVkaXVtPWFsZXJ0ZXMmYXRfY2FtcGFpZ249c2VhcmNoX2FsZXJ0JmF0X2xpbms9Vm9pcl9Bbm5vbmNlJmF0X2lkX2NvbXB0ZT02OGUzZDg0OWYzNWVmZTAwYmViYmI3NzcmYXRfdHlwZV9lbWFpbGluZz1lbWFpbF9hdXRvJmF0X3ZhcmlhbnQ9bmV3X2Rlc2lnbiZzaWduZWRSZWNpcGllbnQ9ZXlKaGJHY2lPaUpJVXpJMU5pSXNJblI1Y0NJNklrcFhWQ0o5LmV5SmxiV0ZwYkNJNkltaDFaMjlzWVd4aGJtUmxMbk50YVVCbmJXRnBiQzVqYjIwaUxDSnBZWFFpT2pFM09UWXdOVE0xTnpaOS4tVWtfdGVWeHBlTHdDOE9ZMU5feFF3M25PUWRLZzFIQkljUURXakI5QVNz",
+   "recu_le": "2026-11-30T15:46:16+00:00",
+   "id": "p-fe24e23b60808c",
+   "photo": "https://file.bienici.com/photo/ag841624-563877335_photos.ubiflow.net_841624_563877335_photos_1.jpg_INSOON_EB_5512801818_20261130161428?width=200&height=160&fit=cover",
+   "zone": true,
+   "vu_le": "2026-11-30T16:37:59.529065+00:00"
+  },
+  {
+   "source": "Bien'ici",
+   "type": "Appartement",
+   "titre": "Appartement 2 pièces 44 m²",
+   "prix": 152000,
+   "prix_m2": 3455,
+   "pieces": 2,
+   "chambres": null,
+   "surface": 44,
+   "terrain": null,
+   "ville": "Monteux",
+   "cp": "84170",
+   "quartier": "",
+   "exclusivite": false,
+   "vendeur": "",
+   "lien": "https://link.bienici.com/lnk/AV0AAKiH-yMAAc28NfgAAQfGmrUAARpdxNUAAAAAAAfAswBrDYzovjb7nBbmTE-H0LoAvwMDKQAHYd4/7/UgsJbTSKkeENqL8B6Uwk1Q/aHR0cHM6Ly93d3cuYmllbmljaS5jb20vYW5ub25jZS9jaXR5YS0xLTIyNC1UQVBQOTUxNTk4P2Zyb21TYXZlZFNlYXJjaElkPTgyZTkyM2RkMDA2YmIwY2M3MjU2M2RiZDc5MDEwMDY4ZjUxOTI3ZjFjODA2YWJmODRmZTNiOTc1OWVhNmQ5ZTQmYXRfY2FuYWw9Q1JNJmF0X21lZGl1bT1hbGVydGVzJmF0X2NhbXBhaWduPXNlYXJjaF9hbGVydCZhdF9saW5rPVZvaXJfQW5ub25jZSZhdF9pZF9jb21wdGU9NjhlM2Q4NDlmMzVlZmUwMGJlYmJiNzc3JmF0X3R5cGVfZW1haWxpbmc9ZW1haWxfYXV0byZhdF92YXJpYW50PW5ld19kZXNpZ24mc2lnbmVkUmVjaXBpZW50PWV5SmhiR2NpT2lKSVV6STFOaUlzSW5SNWNDSTZJa3BYVkNKOS5leUpsYldGcGJDSTZJbWgxWjI5c1lXeGhibVJsTG5OdGFVQm5iV0ZwYkM1amIyMGlMQ0pwWVhRaU9qRTNPVFl3TlRBeE5USjkubk1wT1ZxS2k1SHR0eWpOeXY5Vm9BeVRJTTdhTG52c0pEdDVSNW1kd3pYbw",
+   "recu_le": "2026-11-30T14:49:12+00:00",
+   "id": "p-5e2b400bc462f7",
+   "photo": "https://file.bienici.com/photo/citya-1-224-TAPP951598_dqcwxbr1h80rn.cloudfront.net_166_152611_c474df80-6856-583f-8989-1e57addd6306.jpg?width=200&height=160&fit=cover",
+   "zone": true,
+   "vu_le": "2026-11-30T16:37:59.529038+00:00"
+  },
   {
    "source": "SeLoger",
    "type": "Autre",
