@@ -1,6 +1,6 @@
 {
  "version": 2,
- "maj": "2026-12-04T05:45:18.095760+00:00",
+ "maj": "2026-12-04T14:07:03.459171+00:00",
  "communes": [
   "Monteux",
   "Althen-des-Paluds",
@@ -12,6 +12,28 @@
   "Sarrians"
  ],
  "annonces": [
+  {
+   "source": "SeLoger",
+   "type": "Maison",
+   "titre": "Vente Maison/villa 4 pièces",
+   "prix": 235000,
+   "prix_m2": 3052,
+   "pieces": 4,
+   "chambres": null,
+   "surface": 77,
+   "terrain": null,
+   "ville": "Monteux",
+   "cp": "84170",
+   "quartier": "",
+   "exclusivite": false,
+   "vendeur": "",
+   "lien": "https://www.seloger.com/annonce/achat/provence-alpes-cote-d-azur/vaucluse-84/monteux-84170/269Q7RP1TWVL?utm_source=crm-b2c&utm_medium=email&utm_campaign=ali_seeker_sl_b2c_emailing_standard-alertwl-buy_x_x_france_x_x_x_fr_x_email_x_x&utm_content=adbutton&utm_term=1_1",
+   "recu_le": "2026-12-04T14:04:30+00:00",
+   "id": "p-32eda381c71ea7",
+   "photo": "https://cdnihddipa.cloudimg.io/a/e/b/6/aeb68fcf-716b-4685-95d1-d391ea1370d6.jpg?ci_seal=405bd55a5b04e3562a8a6fe057885cac50d99cda&h=370&w=500",
+   "zone": true,
+   "vu_le": "2026-12-04T14:07:03.458522+00:00"
+  },
   {
    "source": "SeLoger",
    "type": "Maison",
