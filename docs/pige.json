@@ -1,6 +1,6 @@
 {
  "version": 2,
- "maj": "2026-12-03T04:40:05.603808+00:00",
+ "maj": "2026-12-04T05:45:18.095760+00:00",
  "communes": [
   "Monteux",
   "Althen-des-Paluds",
@@ -12,6 +12,28 @@
   "Sarrians"
  ],
  "annonces": [
+  {
+   "source": "SeLoger",
+   "type": "Maison",
+   "titre": "Monteux - En campagne - Mas de Charme",
+   "prix": 556500,
+   "prix_m2": 2675,
+   "pieces": 6,
+   "chambres": null,
+   "surface": 208,
+   "terrain": 4500,
+   "ville": "Monteux",
+   "cp": "84170",
+   "quartier": "",
+   "exclusivite": false,
+   "vendeur": "",
+   "lien": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzksInQiOjYwMzAsInMiOjUxfQAzAAAAAAFtV5XUSbX1nbTqibXQIJZn7uu8lgDBE-kZgMPrAuSmholhvyWTX6dRawXey0BE5bnpODJr5GKhJwa4bpm8LjX8bBNBV-vy16OqVsJ5QzaWDQ",
+   "recu_le": "2026-12-03T18:35:53+00:00",
+   "id": "p-e23d3229d4b98d",
+   "photo": "https://cdnihddipa.cloudimg.io/3/5/e/0/35e01a42-5458-4d30-b832-b014f9ac798e.jpg?ci_seal=4f3452e7386b8176efbd01588bcb7cfd3a54ef25&h=370&w=500",
+   "zone": true,
+   "vu_le": "2026-12-04T05:45:18.095376+00:00"
+  },
   {
    "source": "SeLoger",
    "type": "Maison",
