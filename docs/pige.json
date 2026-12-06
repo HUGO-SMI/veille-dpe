@@ -1,6 +1,6 @@
 {
  "version": 2,
- "maj": "2026-12-06T14:13:42.494565+00:00",
+ "maj": "2026-12-06T21:55:42.012639+00:00",
  "communes": [
   "Monteux",
   "Althen-des-Paluds",
@@ -12,6 +12,28 @@
   "Sarrians"
  ],
  "annonces": [
+  {
+   "source": "SeLoger",
+   "type": "Maison",
+   "titre": "Vente Maison d'architecte 6 pièces",
+   "prix": 899900,
+   "prix_m2": 4917,
+   "pieces": 6,
+   "chambres": null,
+   "surface": 183,
+   "terrain": 7065,
+   "ville": "Pernes-les-Fontaines",
+   "cp": "84210",
+   "quartier": "",
+   "exclusivite": false,
+   "vendeur": "",
+   "lien": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwODIsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFx15cnUE9509fauQK-3fOGqinPZxPsJ9MiJTI-woJlGRqUcolIkQ07IJn5E42MHTMvCicbCHzj5StGHLpNYIS7W5GbojAKdkBYsBcpJCRy7NGS",
+   "recu_le": "2026-12-06T18:21:03+00:00",
+   "id": "p-2e5da287309b6f",
+   "photo": "https://cdnihddipa.cloudimg.io/1/a/a/4/1aa4446b-0324-41fc-8fb7-a29350c886b7.jpg?ci_seal=c1b5da587a6d43651140c3e6f4f0cf9316163b87&h=400&w=540",
+   "zone": true,
+   "vu_le": "2026-12-06T21:55:42.012194+00:00"
+  },
   {
    "source": "SeLoger",
    "type": "Maison",
