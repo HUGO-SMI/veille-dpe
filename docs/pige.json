@@ -1,6 +1,6 @@
 {
  "version": 2,
- "maj": "2026-12-06T21:55:42.012639+00:00",
+ "maj": "2026-12-07T16:42:01.138827+00:00",
  "communes": [
   "Monteux",
   "Althen-des-Paluds",
@@ -12,6 +12,50 @@
   "Sarrians"
  ],
  "annonces": [
+  {
+   "source": "Bien'ici",
+   "type": "Maison",
+   "titre": "Maison 3 pièces 70 m²",
+   "prix": 317500,
+   "prix_m2": 4536,
+   "pieces": 3,
+   "chambres": null,
+   "surface": 70,
+   "terrain": null,
+   "ville": "Sarrians",
+   "cp": "84260",
+   "quartier": "",
+   "exclusivite": false,
+   "vendeur": "",
+   "lien": "https://link.bienici.com/lnk/AWMAAKmwF34AAc28NfgAAQfGmrUAARpdxNUAAAAAAAfAswBrFq5zzKcbBrv-SdqFIGzSa25nAgAHYd4/7/yCssAqTrGuLz5DPRtU2Daw/aHR0cHM6Ly93d3cuYmllbmljaS5jb20vYW5ub25jZS9pbW1vLWZhY2lsZS02MTg0MDA4Mj9mcm9tU2F2ZWRTZWFyY2hJZD1kNGJlZmI1MTVmOWViMDkxYmRlZWM5ZDRkNjMxNzdiZDRiYmJiYzNhOTBlZWQxNWZiNjRiNWMzMGQ5ODBjZmVmJmF0X2NhbmFsPUNSTSZhdF9tZWRpdW09YWxlcnRlcyZhdF9jYW1wYWlnbj1zZWFyY2hfYWxlcnQmYXRfbGluaz1Wb2lyX0Fubm9uY2UmYXRfaWRfY29tcHRlPTY4ZTNkODQ5ZjM1ZWZlMDBiZWJiYjc3NyZhdF90eXBlX2VtYWlsaW5nPWVtYWlsX2F1dG8mYXRfdmFyaWFudD1uZXdfZGVzaWduJnNpZ25lZFJlY2lwaWVudD1leUpoYkdjaU9pSklVekkxTmlJc0luUjVjQ0k2SWtwWFZDSjkuZXlKbGJXRnBiQ0k2SW1oMVoyOXNZV3hoYm1SbExuTnRhVUJuYldGcGJDNWpiMjBpTENKcFlYUWlPakUzT1RZMk5EZzFOako5LlU2Wl9FVm9jQ0VhbXd4dU1USXlKeHhad2ZoaDJuQXgxSVdyckgyUkVsUFU",
+   "recu_le": "2026-12-07T13:02:42+00:00",
+   "id": "p-b6d703fabc32b7",
+   "photo": "https://file.bienici.com/photo/immo-facile-61840082_media.immo-facile.com_office12_gnimmo_stebas_immobilier_catalog_images_pr_p_6_1_8_4_0_0_8_2_61840082a.jpg_DATEMAJ_07_12_2026-11_40_16?width=200&height=160&fit=cover",
+   "zone": true,
+   "vu_le": "2026-12-07T16:42:01.138470+00:00"
+  },
+  {
+   "source": "SeLoger",
+   "type": "Maison",
+   "titre": "MAISON DE VILLE MONTEUX",
+   "prix": 79000,
+   "prix_m2": 1386,
+   "pieces": 3,
+   "chambres": null,
+   "surface": 57,
+   "terrain": null,
+   "ville": "Monteux",
+   "cp": "84170",
+   "quartier": "",
+   "exclusivite": false,
+   "vendeur": "",
+   "lien": "https://www.seloger.com/annonce/achat/provence-alpes-cote-d-azur/vaucluse-84/monteux-84170/26VS5I1N8BPB?utm_source=crm-b2c&utm_medium=email&utm_campaign=ali_seeker_sl_b2c_emailing_standard-alertwl-buy_x_x_france_x_x_x_fr_x_email_x_x&utm_content=adbutton&utm_term=1_1",
+   "recu_le": "2026-12-07T12:11:40+00:00",
+   "id": "p-2031a9db32d8f7",
+   "photo": "https://cdnihddipa.cloudimg.io/6/4/0/9/6409769e-873c-4279-9695-0615cfb70754.heic?ci_seal=c80aae02a9c9ed1d5c7e8b17081c0c3feedad82d&h=370&w=500",
+   "zone": true,
+   "vu_le": "2026-12-07T16:42:01.138446+00:00"
+  },
   {
    "source": "SeLoger",
    "type": "Maison",
