@@ -1,6 +1,6 @@
 {
  "version": 2,
- "maj": "2026-12-08T05:30:08.203160+00:00",
+ "maj": "2026-12-08T17:04:55.819326+00:00",
  "communes": [
   "Monteux",
   "Althen-des-Paluds",
@@ -12,6 +12,28 @@
   "Sarrians"
  ],
  "annonces": [
+  {
+   "source": "SeLoger",
+   "type": "Appartement",
+   "titre": "Maison - Garage, piscine et studio indépendant",
+   "prix": 300000,
+   "prix_m2": 3714,
+   "pieces": 4,
+   "chambres": null,
+   "surface": 80,
+   "terrain": 815,
+   "ville": "Monteux",
+   "cp": "84170",
+   "quartier": "",
+   "exclusivite": false,
+   "vendeur": "",
+   "lien": "https://www.seloger.com/annonce/achat/provence-alpes-cote-d-azur/vaucluse-84/monteux-84170/26SPI1QVRUTK?utm_source=crm-b2c&utm_medium=email&utm_campaign=ali_seeker_sl_b2c_emailing_resend-alertwl-buy_x_x_france_x_x_x_fr_x_email_x_x&utm_content=adbutton&utm_term=1_1&ssa_id=7bf5ea5e-312f-4d5d-bb31-3535467b622d",
+   "recu_le": "2026-12-08T16:11:27+00:00",
+   "id": "p-769dc5533abdca",
+   "photo": "https://cdnihddipa.cloudimg.io/d/c/6/b/dc6b4d2f-167b-4b07-85c9-4d0a8ec0300c.jpg?ci_seal=d9599fafd5555f71722cb3343d6f5207f5063f34&h=370&w=500",
+   "zone": true,
+   "vu_le": "2026-12-08T17:04:55.818925+00:00"
+  },
   {
    "source": "SeLoger",
    "type": "Maison",
