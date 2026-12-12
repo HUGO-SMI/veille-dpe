@@ -1,6 +1,6 @@
 {
  "version": 2,
- "maj": "2026-12-11T21:44:36.681732+00:00",
+ "maj": "2026-12-12T20:27:58.654080+00:00",
  "communes": [
   "Monteux",
   "Althen-des-Paluds",
@@ -12,6 +12,28 @@
   "Sarrians"
  ],
  "annonces": [
+  {
+   "source": "SeLoger",
+   "type": "Maison",
+   "titre": "Authentique mas provençal en pierre avec dépendenc...",
+   "prix": 861000,
+   "prix_m2": 2488,
+   "pieces": 6,
+   "chambres": null,
+   "surface": 346,
+   "terrain": 20000,
+   "ville": "Monteux",
+   "cp": "84170",
+   "quartier": "",
+   "exclusivite": false,
+   "vendeur": "",
+   "lien": "https://www.seloger.com/annonce/achat/provence-alpes-cote-d-azur/vaucluse-84/monteux-84170/26IN5S41CC8K?utm_source=crm-b2c&utm_medium=email&utm_campaign=ali_seeker_sl_b2c_emailing_resend-alertwl-buy_x_x_france_x_x_x_fr_x_email_x_x&utm_content=adbutton&utm_term=1_1&ssa_id=7bf5ea5e-312f-4d5d-bb31-3535467b622d",
+   "recu_le": "2026-12-12T14:38:53+00:00",
+   "id": "p-29d1418bb66d6a",
+   "photo": "https://cdnihddipa.cloudimg.io/a/0/4/4/a044f5d1-23c8-4102-bb69-96a8db8dc11b.jpg?ci_seal=7286f85b3eeebba5e6202ed33f0fbf2cdeda5473&h=370&w=500",
+   "zone": true,
+   "vu_le": "2026-12-12T20:27:58.648814+00:00"
+  },
   {
    "source": "Bien'ici",
    "type": "Appartement",
@@ -1253,7 +1275,7 @@
    "pieces": 5,
    "chambres": null,
    "surface": 200,
-   "terrain": null,
+   "terrain": 24000,
    "ville": "Monteux",
    "cp": "84170",
    "quartier": "",
