@@ -1,6 +1,6 @@
 {
  "version": 2,
- "maj": "2026-12-12T20:27:58.654080+00:00",
+ "maj": "2026-12-13T08:52:53.253242+00:00",
  "communes": [
   "Monteux",
   "Althen-des-Paluds",
@@ -2287,7 +2287,7 @@
    "pieces": 6,
    "chambres": null,
    "surface": 173,
-   "terrain": null,
+   "terrain": 840,
    "ville": "Monteux",
    "cp": "84170",
    "quartier": "",
