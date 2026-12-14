@@ -1,6 +1,6 @@
 {
  "version": 2,
- "maj": "2026-12-14T00:35:33.958309+00:00",
+ "maj": "2026-12-14T22:00:30.755245+00:00",
  "communes": [
   "Monteux",
   "Althen-des-Paluds",
@@ -12,6 +12,28 @@
   "Sarrians"
  ],
  "annonces": [
+  {
+   "source": "SeLoger",
+   "type": "Maison",
+   "titre": "Vente Maison/villa 5 pièces",
+   "prix": 550000,
+   "prix_m2": 3125,
+   "pieces": 5,
+   "chambres": null,
+   "surface": 176,
+   "terrain": 8000,
+   "ville": "Bédarrides",
+   "cp": "84370",
+   "quartier": "",
+   "exclusivite": false,
+   "vendeur": "",
+   "lien": "https://www.seloger.com/annonce/achat/provence-alpes-cote-d-azur/vaucluse-84/bedarrides-84370/26W4SDJL6K8F?utm_source=crm-b2c&utm_medium=email&utm_campaign=ali_seeker_sl_b2c_emailing_relaxed-alertwl-buy_x_x_france_x_x_x_fr_x_email_x_x&utm_content=adbutton&utm_term=1_1",
+   "recu_le": "2026-12-14T20:18:46+00:00",
+   "id": "p-ad15589f02d29f",
+   "photo": "https://cdnihddipa.cloudimg.io/3/9/6/f/396f4706-77fa-463a-8e2f-03b867eefbd9.jpg?ci_seal=ff8bd37b3c127d19e5cfc9ec426fd12354de829e&h=400&w=540",
+   "zone": false,
+   "vu_le": "2026-12-14T22:00:30.754810+00:00"
+  },
   {
    "source": "SeLoger",
    "type": "Maison",
