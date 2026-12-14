@@ -1,6 +1,6 @@
 {
  "version": 2,
- "maj": "2026-12-13T08:52:53.253242+00:00",
+ "maj": "2026-12-14T00:35:33.958309+00:00",
  "communes": [
   "Monteux",
   "Althen-des-Paluds",
@@ -12,6 +12,28 @@
   "Sarrians"
  ],
  "annonces": [
+  {
+   "source": "SeLoger",
+   "type": "Maison",
+   "titre": "Maison individuelle au calme et beau jardin arboré",
+   "prix": 242000,
+   "prix_m2": 2000,
+   "pieces": 6,
+   "chambres": null,
+   "surface": 121,
+   "terrain": 660,
+   "ville": "Monteux",
+   "cp": "84170",
+   "quartier": "",
+   "exclusivite": false,
+   "vendeur": "",
+   "lien": "https://www.seloger.com/annonce/achat/provence-alpes-cote-d-azur/vaucluse-84/monteux-84170/267FGMJGB2FE?utm_source=crm-b2c&utm_medium=email&utm_campaign=ali_seeker_sl_b2c_emailing_resend-alertwl-buy_x_x_france_x_x_x_fr_x_email_x_x&utm_content=adbutton&utm_term=1_1&ssa_id=7bf5ea5e-312f-4d5d-bb31-3535467b622d",
+   "recu_le": "2026-12-13T16:33:47+00:00",
+   "id": "p-eddc1d183bb104",
+   "photo": "https://cdnihddipa.cloudimg.io/0/0/e/7/00e74a7f-2bb4-49ee-86ba-02cdfe68c9a0.jpg?ci_seal=75c8922436c16cfe11812d5940d81fa2a3d88d10&h=370&w=500",
+   "zone": true,
+   "vu_le": "2026-12-14T00:35:33.957896+00:00"
+  },
   {
    "source": "SeLoger",
    "type": "Maison",
@@ -2309,7 +2331,7 @@
    "pieces": 12,
    "chambres": null,
    "surface": 285,
-   "terrain": null,
+   "terrain": 2009,
    "ville": "Monteux",
    "cp": "84170",
    "quartier": "",
