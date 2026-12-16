@@ -1,6 +1,6 @@
 {
  "version": 2,
- "maj": "2026-12-16T15:51:28.761876+00:00",
+ "maj": "2026-12-16T22:56:13.013930+00:00",
  "communes": [
   "Monteux",
   "Althen-des-Paluds",
@@ -12,6 +12,28 @@
   "Sarrians"
  ],
  "annonces": [
+  {
+   "source": "Bien'ici",
+   "type": "Maison",
+   "titre": "Maison 6 pièces 216 m²",
+   "prix": 433000,
+   "prix_m2": 2005,
+   "pieces": 6,
+   "chambres": null,
+   "surface": 216,
+   "terrain": null,
+   "ville": "Althen-des-Paluds",
+   "cp": "84210",
+   "quartier": "",
+   "exclusivite": false,
+   "vendeur": "",
+   "lien": "https://link.bienici.com/lnk/AV4AAKnNSPYAAc28NfgAAQfGmrUAARpdxNUAAAAAAAfAswBrIsmMtwpJpNaSRxO87NSBU_yrbAAHYd4/7/5QUFWDQoPlkf5HDqY5Cxfw/aHR0cHM6Ly93d3cuYmllbmljaS5jb20vYW5ub25jZS9uZXR0eS1jb21wYW55NTE2MDB4YmktaG91c2UtMzk0NzY_ZnJvbVNhdmVkU2VhcmNoSWQ9ZDRiZWZiNTE1ZjllYjA5MWJkZWVjOWQ0ZDYzMTc3YmQ0YmJiYmMzYTkwZWVkMTVmYjY0YjVjMzBkOTgwY2ZlZiZhdF9jYW5hbD1DUk0mYXRfbWVkaXVtPWFsZXJ0ZXMmYXRfY2FtcGFpZ249c2VhcmNoX2FsZXJ0JmF0X2xpbms9Vm9pcl9Bbm5vbmNlJmF0X2lkX2NvbXB0ZT02OGUzZDg0OWYzNWVmZTAwYmViYmI3NzcmYXRfdHlwZV9lbWFpbGluZz1lbWFpbF9hdXRvJmF0X3ZhcmlhbnQ9bmV3X2Rlc2lnbiZzaWduZWRSZWNpcGllbnQ9ZXlKaGJHY2lPaUpJVXpJMU5pSXNJblI1Y0NJNklrcFhWQ0o5LmV5SmxiV0ZwYkNJNkltaDFaMjlzWVd4aGJtUmxMbk50YVVCbmJXRnBiQzVqYjIwaUxDSnBZWFFpT2pFM09UYzBOREU1TXpKOS5uTXNJd1RrTjM2elJoWkNvRWtjXzZDb0REVTFicUs3c1ZBZktjUVljdS1R",
+   "recu_le": "2026-12-16T17:25:32+00:00",
+   "id": "p-5623efbd159673",
+   "photo": "https://file.bienici.com/photo/netty-company51600xbi-house-39476_img.netty.immo_productcw_company51600xbi_36_VM39476_179614407520_VM39476_1_original.jpg?width=200&height=160&fit=cover",
+   "zone": true,
+   "vu_le": "2026-12-16T22:56:13.013688+00:00"
+  },
   {
    "source": "SeLoger",
    "type": "Maison",
