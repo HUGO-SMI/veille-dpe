@@ -1,6 +1,6 @@
 {
  "version": 2,
- "maj": "2026-12-17T11:28:54.328670+00:00",
+ "maj": "2026-12-17T17:19:41.745817+00:00",
  "communes": [
   "Monteux",
   "Althen-des-Paluds",
@@ -12,6 +12,50 @@
   "Sarrians"
  ],
  "annonces": [
+  {
+   "source": "Bien'ici",
+   "type": "Maison",
+   "titre": "Maison 4 pièces 102 m²",
+   "prix": 195000,
+   "prix_m2": 1912,
+   "pieces": 4,
+   "chambres": null,
+   "surface": 102,
+   "terrain": null,
+   "ville": "Aubignan",
+   "cp": "84810",
+   "quartier": "",
+   "exclusivite": true,
+   "vendeur": "",
+   "lien": "https://link.bienici.com/lnk/AWYAAK3gsyMAAc28NfgAAQfGmrUAARpdxNUAAAAAAAfAswBrJATiay8kbtz0TUSASV0brTIpjAAHYd4/7/IGgnzVSo_cfq-XHM5z0h_w/aHR0cHM6Ly93d3cuYmllbmljaS5jb20vYW5ub25jZS9hcGltby04NzE1NTU2OD9mcm9tU2F2ZWRTZWFyY2hJZD1kNGJlZmI1MTVmOWViMDkxYmRlZWM5ZDRkNjMxNzdiZDRiYmJiYzNhOTBlZWQxNWZiNjRiNWMzMGQ5ODBjZmVmJmF0X2NhbmFsPUNSTSZhdF9tZWRpdW09YWxlcnRlcyZhdF9jYW1wYWlnbj1zZWFyY2hfYWxlcnQmYXRfbGluaz1Wb2lyX0Fubm9uY2UmYXRfaWRfY29tcHRlPTY4ZTNkODQ5ZjM1ZWZlMDBiZWJiYjc3NyZhdF90eXBlX2VtYWlsaW5nPWVtYWlsX2F1dG8mYXRfdmFyaWFudD1uZXdfZGVzaWduJnNpZ25lZFJlY2lwaWVudD1leUpoYkdjaU9pSklVekkxTmlJc0luUjVjQ0k2SWtwWFZDSjkuZXlKbGJXRnBiQ0k2SW1oMVoyOXNZV3hoYm1SbExuTnRhVUJuYldGcGJDNWpiMjBpTENKcFlYUWlPakUzT1RjMU1qSTJOVGg5LmRFcjhEVlVFVnNvX0NrTkRSblUtUEJlS2ZPdl9QclJJZUh0SEo4X3FjR1E",
+   "recu_le": "2026-12-17T15:50:58+00:00",
+   "id": "p-724304a1637bd0",
+   "photo": "https://file.bienici.com/photo/apimo-87155568_media.apimo.pro_cache_c6e4abc3b379f85dda2ee311fc33ed55_c605c5a4e1_4080-original.jpg?width=200&height=160&fit=cover",
+   "zone": true,
+   "vu_le": "2026-12-17T17:19:41.745106+00:00"
+  },
+  {
+   "source": "SeLoger",
+   "type": "Maison",
+   "titre": "Maison familiale 106 m² – 3 chambres – Bureau – Ga...",
+   "prix": 240000,
+   "prix_m2": 2264,
+   "pieces": 5,
+   "chambres": 3,
+   "surface": 106,
+   "terrain": 106,
+   "ville": "Althen-des-Paluds",
+   "cp": "84210",
+   "quartier": "",
+   "exclusivite": false,
+   "vendeur": "",
+   "lien": "https://www.seloger.com/annonce/achat/provence-alpes-cote-d-azur/vaucluse-84/althen-des-paluds-84210/26GVZ669RGPM?utm_source=crm-b2c&utm_medium=email&utm_campaign=ali_seeker_sl_b2c_emailing_relaxed-alertwl-buy_x_x_france_x_x_x_fr_x_email_x_x&utm_content=adbutton&utm_term=1_1",
+   "recu_le": "2026-12-17T15:47:57+00:00",
+   "id": "p-09280b20e25730",
+   "photo": "https://cdnihddipa.cloudimg.io/7/2/1/a/721a90e1-38f9-43b9-b282-8bbdfdd38c9e.jpg?ci_seal=afd0fbcc52d445d7aa87113f770cb99e7546dc06&h=400&w=540",
+   "zone": true,
+   "vu_le": "2026-12-17T17:19:41.745086+00:00"
+  },
   {
    "source": "Bien'ici",
    "type": "Maison",
