@@ -1,6 +1,6 @@
 {
  "version": 2,
- "maj": "2026-12-17T21:27:29.411021+00:00",
+ "maj": "2026-12-18T10:57:52.755097+00:00",
  "communes": [
   "Monteux",
   "Althen-des-Paluds",
@@ -12,6 +12,28 @@
   "Sarrians"
  ],
  "annonces": [
+  {
+   "source": "SeLoger",
+   "type": "Maison",
+   "titre": "Maison 117 m² – Jardin terrasse, piscine et parkin...",
+   "prix": 262000,
+   "prix_m2": 2239,
+   "pieces": 5,
+   "chambres": null,
+   "surface": 117,
+   "terrain": 117,
+   "ville": "Carpentras",
+   "cp": "84200",
+   "quartier": "",
+   "exclusivite": false,
+   "vendeur": "",
+   "lien": "https://www.seloger.com/annonce/achat/provence-alpes-cote-d-azur/vaucluse-84/carpentras-84200/26ZY2CC6KLUS?utm_source=crm-b2c&utm_medium=email&utm_campaign=ali_seeker_sl_b2c_emailing_relaxed-alertwl-buy_x_x_france_x_x_x_fr_x_email_x_x&utm_content=adbutton&utm_term=1_1",
+   "recu_le": "2026-12-18T09:38:22+00:00",
+   "id": "p-e814f2d37ea4f2",
+   "photo": "https://cdnihddipa.cloudimg.io/d/4/6/3/d4638657-e24f-43a1-87a8-4bee83d96497.jpg?ci_seal=d50671088d6040898b7c74fa5510dc16dcf21802&h=400&w=540",
+   "zone": false,
+   "vu_le": "2026-12-18T10:57:52.754487+00:00"
+  },
   {
    "source": "Bien'ici",
    "type": "Appartement",
