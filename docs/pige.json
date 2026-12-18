@@ -1,6 +1,6 @@
 {
  "version": 2,
- "maj": "2026-12-18T16:40:29.930848+00:00",
+ "maj": "2026-12-18T20:50:11.099404+00:00",
  "communes": [
   "Monteux",
   "Althen-des-Paluds",
@@ -12,6 +12,28 @@
   "Sarrians"
  ],
  "annonces": [
+  {
+   "source": "SeLoger",
+   "type": "Maison",
+   "titre": "Maison de plain-pied lumineuse avec beau potentiel...",
+   "prix": 299600,
+   "prix_m2": 2774,
+   "pieces": 4,
+   "chambres": null,
+   "surface": 108,
+   "terrain": 683,
+   "ville": "Monteux",
+   "cp": "84170",
+   "quartier": "",
+   "exclusivite": false,
+   "vendeur": "",
+   "lien": "https://www.seloger.com/annonce/achat/provence-alpes-cote-d-azur/vaucluse-84/monteux-84170/267FHASSQIK3?utm_source=crm-b2c&utm_medium=email&utm_campaign=ali_seeker_sl_b2c_emailing_standard-alertwl-buy_x_x_france_x_x_x_fr_x_email_x_x&utm_content=adbutton&utm_term=1_1",
+   "recu_le": "2026-12-18T17:23:44+00:00",
+   "id": "p-0a1b9393d69427",
+   "photo": "https://cdnihddipa.cloudimg.io/1/2/4/8/12486f6c-e6a3-4737-a63a-2a84ee9b2e1a.jpg?ci_seal=b1ba2c93534c99b6f14e71520202ecd7aa32b9f7&h=370&w=500",
+   "zone": true,
+   "vu_le": "2026-12-18T20:50:11.098967+00:00"
+  },
   {
    "source": "SeLoger",
    "type": "Maison",
