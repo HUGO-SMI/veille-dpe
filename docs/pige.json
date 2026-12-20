@@ -1,6 +1,6 @@
 {
  "version": 2,
- "maj": "2026-12-19T22:27:49.128592+00:00",
+ "maj": "2026-12-20T10:37:26.584271+00:00",
  "communes": [
   "Monteux",
   "Althen-des-Paluds",
@@ -12,6 +12,28 @@
   "Sarrians"
  ],
  "annonces": [
+  {
+   "source": "SeLoger",
+   "type": "Maison",
+   "titre": "CARPENTRAS – Maison récente 3 chambres avec jardin",
+   "prix": 286000,
+   "prix_m2": 3448,
+   "pieces": 4,
+   "chambres": 3,
+   "surface": 82,
+   "terrain": 464,
+   "ville": "Carpentras",
+   "cp": "84200",
+   "quartier": "",
+   "exclusivite": false,
+   "vendeur": "",
+   "lien": "https://www.seloger.com/annonce/achat/provence-alpes-cote-d-azur/vaucluse-84/carpentras-84200/26K4M1KYXA7A?utm_source=crm-b2c&utm_medium=email&utm_campaign=ali_seeker_sl_b2c_emailing_relaxed-alertwl-buy_x_x_france_x_x_x_fr_x_email_x_x&utm_content=adbutton&utm_term=1_1",
+   "recu_le": "2026-12-20T06:13:38+00:00",
+   "id": "p-33950407d579b5",
+   "photo": "https://cdnihddipa.cloudimg.io/b/f/b/0/bfb0922e-6d9c-4dcb-a0d3-e1862ff740a9.jpg?ci_seal=c67b4383e5c2e560bc208d762321a95f21c0f3dc&h=400&w=540",
+   "zone": false,
+   "vu_le": "2026-12-20T10:37:26.584014+00:00"
+  },
   {
    "source": "SeLoger",
    "type": "Maison",
