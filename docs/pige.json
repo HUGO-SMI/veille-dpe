@@ -1,6 +1,6 @@
 {
  "version": 2,
- "maj": "2026-12-20T23:06:58.150166+00:00",
+ "maj": "2026-12-21T12:39:41.426939+00:00",
  "communes": [
   "Monteux",
   "Althen-des-Paluds",
@@ -12,6 +12,28 @@
   "Sarrians"
  ],
  "annonces": [
+  {
+   "source": "Bien'ici",
+   "type": "Maison",
+   "titre": "Maison 9 pièces 230 m²",
+   "prix": 798000,
+   "prix_m2": 3470,
+   "pieces": 9,
+   "chambres": null,
+   "surface": 230,
+   "terrain": null,
+   "ville": "Sarrians",
+   "cp": "84260",
+   "quartier": "",
+   "exclusivite": false,
+   "vendeur": "",
+   "lien": "https://link.bienici.com/lnk/AV0AAKnnvXwAAc28NfgAAQfGmrUAARpdxNUAAAAAAAfAswBrKQ_Px0lW6ce2RxWyPTsYhGZprQAHYd4/7/yahnEL7qoMDd4Nna7If4yA/aHR0cHM6Ly93d3cuYmllbmljaS5jb20vYW5ub25jZS9pYWQtZnJhbmNlLTIxNDE5NzY_ZnJvbVNhdmVkU2VhcmNoSWQ9ZDRiZWZiNTE1ZjllYjA5MWJkZWVjOWQ0ZDYzMTc3YmQ0YmJiYmMzYTkwZWVkMTVmYjY0YjVjMzBkOTgwY2ZlZiZhdF9jYW5hbD1DUk0mYXRfbWVkaXVtPWFsZXJ0ZXMmYXRfY2FtcGFpZ249c2VhcmNoX2FsZXJ0JmF0X2xpbms9Vm9pcl9Bbm5vbmNlJmF0X2lkX2NvbXB0ZT02OGUzZDg0OWYzNWVmZTAwYmViYmI3NzcmYXRfdHlwZV9lbWFpbGluZz1lbWFpbF9hdXRvJmF0X3ZhcmlhbnQ9bmV3X2Rlc2lnbiZzaWduZWRSZWNpcGllbnQ9ZXlKaGJHY2lPaUpJVXpJMU5pSXNJblI1Y0NJNklrcFhWQ0o5LmV5SmxiV0ZwYkNJNkltaDFaMjlzWVd4aGJtUmxMbk50YVVCbmJXRnBiQzVqYjIwaUxDSnBZWFFpT2pFM09UYzROVE14TXpSOS5SY2ZNcnV2bGNBWlhKVF9rbV9pY1Zrem1LTjhqN1REbjRib2MwUEtNblFF",
+   "recu_le": "2026-12-21T11:38:54+00:00",
+   "id": "p-63571a51c3647e",
+   "photo": "https://file.bienici.com/photo/iad-france-2141976_images.playiad.com_property_broadcast_2026_10_22_01a1630479f4c6e52c3d2abb47e4f510.png?width=200&height=160&fit=cover",
+   "zone": true,
+   "vu_le": "2026-12-21T12:39:41.426590+00:00"
+  },
   {
    "source": "SeLoger",
    "type": "Maison",
