@@ -1,6 +1,6 @@
 {
  "version": 2,
- "maj": "2026-12-21T12:39:41.426939+00:00",
+ "maj": "2026-12-21T21:19:15.153080+00:00",
  "communes": [
   "Monteux",
   "Althen-des-Paluds",
@@ -12,6 +12,28 @@
   "Sarrians"
  ],
  "annonces": [
+  {
+   "source": "Bien'ici",
+   "type": "Maison",
+   "titre": "Maison 7 pièces 335 m²",
+   "prix": 861000,
+   "prix_m2": 2570,
+   "pieces": 7,
+   "chambres": 5,
+   "surface": 335,
+   "terrain": 21440,
+   "ville": "Monteux",
+   "cp": "84170",
+   "quartier": "",
+   "exclusivite": false,
+   "vendeur": "",
+   "lien": "https://link.bienici.com/lnk/AVoAAKs8SQUAAc28NfgAAQfGmrUAARpdxNUAAAAAAAfAswBrKWlDV93LWnhMTMWPHLGeQ9vVSQAHYd4/7/LFNgTLerKiR7gYoLHItmyA/aHR0cHM6Ly93d3cuYmllbmljaS5jb20vYW5ub25jZS9oZWt0b3ItMl9HQklNTU9CSUxJRVIyMDI1LTEwODEyP2Zyb21TYXZlZFNlYXJjaElkPTIwZTg2MjE3YTQ5ZjQ5NDc1NGJjNDEwNjQzZTIyNzYzMWI1Y2I5OGRkYjYzYmZkNTM1MmRjZmVjZGZjYTliOWImYXRfY2FuYWw9Q1JNJmF0X21lZGl1bT1hbGVydGVzJmF0X2NhbXBhaWduPXNlYXJjaF9hbGVydCZhdF9saW5rPVZvaXJfQW5ub25jZSZhdF9pZF9jb21wdGU9NjhlM2Q4NDlmMzVlZmUwMGJlYmJiNzc3JmF0X3R5cGVfZW1haWxpbmc9ZW1haWxfYXV0byZhdF92YXJpYW50PW5ld19kZXNpZ24mc2lnbmVkUmVjaXBpZW50PWV5SmhiR2NpT2lKSVV6STFOaUlzSW5SNWNDSTZJa3BYVkNKOS5leUpsYldGcGJDSTZJbWgxWjI5c1lXeGhibVJsTG5OdGFVQm5iV0ZwYkM1amIyMGlMQ0pwWVhRaU9qRTNPVGM0TnpZd016VjkuX2tIb2VzeXZINy1vUEZKbnZtazRxeWp0WktFMmFBcF9nMWF3Q3h3ZUpOcw",
+   "recu_le": "2026-12-21T18:00:35+00:00",
+   "id": "p-9461519e5ef93b",
+   "photo": "https://file.bienici.com/photo/hektor-2_GBIMMOBILIER2025-10812_gb-immobilier.staticlbi.com_original_images_biens_2_6cd98fd3954215dee306746149cf7b6c_photo_2f4e72bffc806e1ccd8d41d26c79e22b.jpg?width=200&height=160&fit=cover",
+   "zone": true,
+   "vu_le": "2026-12-21T21:19:15.152433+00:00"
+  },
   {
    "source": "Bien'ici",
    "type": "Maison",
