@@ -1,6 +1,6 @@
 {
  "version": 2,
- "maj": "2026-12-23T12:01:17.832176+00:00",
+ "maj": "2026-12-23T18:56:43.421307+00:00",
  "communes": [
   "Monteux",
   "Althen-des-Paluds",
@@ -12,6 +12,28 @@
   "Sarrians"
  ],
  "annonces": [
+  {
+   "source": "SeLoger",
+   "type": "Maison",
+   "titre": "Maison À Vendre Monteux - 2 chambres + bureau - gr...",
+   "prix": 299000,
+   "prix_m2": 3646,
+   "pieces": 3,
+   "chambres": 2,
+   "surface": 82,
+   "terrain": 810,
+   "ville": "Monteux",
+   "cp": "84170",
+   "quartier": "",
+   "exclusivite": false,
+   "vendeur": "",
+   "lien": "https://www.seloger.com/annonce/achat/provence-alpes-cote-d-azur/vaucluse-84/monteux-84170/26ISL1JY49EJ?utm_source=crm-b2c&utm_medium=email&utm_campaign=ali_seeker_sl_b2c_emailing_resend-alertwl-buy_x_x_france_x_x_x_fr_x_email_x_x&utm_content=adbutton&utm_term=1_1&ssa_id=7bf5ea5e-312f-4d5d-bb31-3535467b622d",
+   "recu_le": "2026-12-23T17:43:17+00:00",
+   "id": "p-79f75a70d2e0a2",
+   "photo": "https://cdnihddipa.cloudimg.io/9/5/d/d/95dd65e1-19b1-4a06-ae04-b485ab3ab605.jpg?ci_seal=045928102351cea7fa68229855f5ba4e1e453781&h=370&w=500",
+   "zone": true,
+   "vu_le": "2026-12-23T18:56:43.420556+00:00"
+  },
   {
    "source": "SeLoger",
    "type": "Maison",
