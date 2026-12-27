@@ -1,6 +1,6 @@
 {
  "version": 2,
- "maj": "2026-12-27T11:38:10.454852+00:00",
+ "maj": "2026-12-27T17:31:16.924451+00:00",
  "communes": [
   "Monteux",
   "Althen-des-Paluds",
@@ -12,6 +12,28 @@
   "Sarrians"
  ],
  "annonces": [
+  {
+   "source": "SeLoger",
+   "type": "Maison",
+   "titre": "Vente Maison/villa 4 pièces",
+   "prix": 308000,
+   "prix_m2": 3242,
+   "pieces": 4,
+   "chambres": null,
+   "surface": 95,
+   "terrain": 500,
+   "ville": "Carpentras",
+   "cp": "84200",
+   "quartier": "",
+   "exclusivite": false,
+   "vendeur": "",
+   "lien": "https://www.seloger.com/annonce/achat/provence-alpes-cote-d-azur/vaucluse-84/carpentras-84200/26GU2F3WRRVB?utm_source=crm-b2c&utm_medium=email&utm_campaign=ali_seeker_sl_b2c_emailing_relaxed-alertwl-buy_x_x_france_x_x_x_fr_x_email_x_x&utm_content=adbutton&utm_term=1_1",
+   "recu_le": "2026-12-27T15:54:18+00:00",
+   "id": "p-e05502695d9e89",
+   "photo": "https://cdnihddipa.cloudimg.io/4/b/4/d/4b4d9564-1298-47f1-9c71-5c6bfc579b7f.jpg?ci_seal=6c1d755c840421621fc4385095677efae0c6d76e&h=400&w=540",
+   "zone": false,
+   "vu_le": "2026-12-27T17:31:16.924054+00:00"
+  },
   {
    "source": "Bien'ici",
    "type": "Maison",
