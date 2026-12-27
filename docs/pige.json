@@ -1,6 +1,6 @@
 {
  "version": 2,
- "maj": "2026-12-27T00:08:56.589926+00:00",
+ "maj": "2026-12-27T11:38:10.454852+00:00",
  "communes": [
   "Monteux",
   "Althen-des-Paluds",
@@ -12,6 +12,28 @@
   "Sarrians"
  ],
  "annonces": [
+  {
+   "source": "Bien'ici",
+   "type": "Maison",
+   "titre": "Maison 3 pièces 48 m²",
+   "prix": 139000,
+   "prix_m2": 2896,
+   "pieces": 3,
+   "chambres": null,
+   "surface": 48,
+   "terrain": null,
+   "ville": "Aubignan",
+   "cp": "84810",
+   "quartier": "",
+   "exclusivite": true,
+   "vendeur": "",
+   "lien": "https://link.bienici.com/lnk/AWUAAKzbYJEAAc28NfgAAQfGmrUAARpdxNUAAAAAAAfAswBrMKk8XBjZoZdKQkCXz_4RtUR6QQAHYd4/7/ttaY-I9riiQA1g4GK4Lddg/aHR0cHM6Ly93d3cuYmllbmljaS5jb20vYW5ub25jZS9zYWZ0aS0xLTE3NTcwODQ_ZnJvbVNhdmVkU2VhcmNoSWQ9ZDRiZWZiNTE1ZjllYjA5MWJkZWVjOWQ0ZDYzMTc3YmQ0YmJiYmMzYTkwZWVkMTVmYjY0YjVjMzBkOTgwY2ZlZiZhdF9jYW5hbD1DUk0mYXRfbWVkaXVtPWFsZXJ0ZXMmYXRfY2FtcGFpZ249c2VhcmNoX2FsZXJ0JmF0X2xpbms9Vm9pcl9Bbm5vbmNlJmF0X2lkX2NvbXB0ZT02OGUzZDg0OWYzNWVmZTAwYmViYmI3NzcmYXRfdHlwZV9lbWFpbGluZz1lbWFpbF9hdXRvJmF0X3ZhcmlhbnQ9bmV3X2Rlc2lnbiZzaWduZWRSZWNpcGllbnQ9ZXlKaGJHY2lPaUpJVXpJMU5pSXNJblI1Y0NJNklrcFhWQ0o5LmV5SmxiV0ZwYkNJNkltaDFaMjlzWVd4aGJtUmxMbk50YVVCbmJXRnBiQzVqYjIwaUxDSnBZWFFpT2pFM09UZ3pOVEV4TmpSOS51b1J0Y3FKZ3JiWmhSOXVYbEhDSm5FenRfblNBc1lPWGsycHVmbU9QYTZr",
+   "recu_le": "2026-12-27T05:59:24+00:00",
+   "id": "p-7c416db87bedfc",
+   "photo": "https://file.bienici.com/photo/safti-1-1757084_cdn.safti.fr_bien-photo_71_57_1757084_9a0fff0ea13d2736caa1d26832dbafed42e3e0ea_rg-2.jpg?width=200&height=160&fit=cover",
+   "zone": true,
+   "vu_le": "2026-12-27T11:38:10.454252+00:00"
+  },
   {
    "source": "SeLoger",
    "type": "Maison",
