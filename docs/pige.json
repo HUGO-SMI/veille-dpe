@@ -1,6 +1,6 @@
 {
  "version": 2,
- "maj": "2026-12-28T13:58:03.590748+00:00",
+ "maj": "2026-12-28T23:43:27.223371+00:00",
  "communes": [
   "Monteux",
   "Althen-des-Paluds",
@@ -12,6 +12,28 @@
   "Sarrians"
  ],
  "annonces": [
+  {
+   "source": "SeLoger",
+   "type": "Appartement",
+   "titre": "A VENDRE - MONTEUX - MASION - T4 100 m2",
+   "prix": 259500,
+   "prix_m2": 2595,
+   "pieces": 4,
+   "chambres": null,
+   "surface": 100,
+   "terrain": 241,
+   "ville": "Monteux",
+   "cp": "84170",
+   "quartier": "",
+   "exclusivite": false,
+   "vendeur": "",
+   "lien": "https://www.seloger.com/annonce/achat/provence-alpes-cote-d-azur/vaucluse-84/monteux-84170/267SG7DYMNTA?utm_source=crm-b2c&utm_medium=email&utm_campaign=ali_seeker_sl_b2c_emailing_resend-alertwl-buy_x_x_france_x_x_x_fr_x_email_x_x&utm_content=adbutton&utm_term=1_1&ssa_id=7bf5ea5e-312f-4d5d-bb31-3535467b622d",
+   "recu_le": "2026-12-28T20:28:59+00:00",
+   "id": "p-9dff067ff32bb0",
+   "photo": "https://cdnihddipa.cloudimg.io/7/6/b/d/76bd5fc3-810f-4409-b89e-01590bddd9fc.jpg?ci_seal=1cb715d755aece08d473602452c5055450fe2f93&h=370&w=500",
+   "zone": true,
+   "vu_le": "2026-12-28T23:43:27.223110+00:00"
+  },
   {
    "source": "SeLoger",
    "type": "Maison",
