@@ -1,6 +1,6 @@
 {
  "version": 2,
- "maj": "2026-12-29T13:21:33.282424+00:00",
+ "maj": "2026-12-29T20:56:08.418307+00:00",
  "communes": [
   "Monteux",
   "Althen-des-Paluds",
@@ -12,6 +12,50 @@
   "Sarrians"
  ],
  "annonces": [
+  {
+   "source": "SeLoger",
+   "type": "Maison",
+   "titre": "Maison Carpentras 7 pièces - Jardin - Double garag...",
+   "prix": 440000,
+   "prix_m2": 2114,
+   "pieces": 7,
+   "chambres": null,
+   "surface": 208,
+   "terrain": 9037,
+   "ville": "Carpentras",
+   "cp": "84200",
+   "quartier": "",
+   "exclusivite": false,
+   "vendeur": "",
+   "lien": "https://www.seloger.com/annonce/achat/provence-alpes-cote-d-azur/vaucluse-84/carpentras-84200/262Y5J8PXD62?utm_source=crm-b2c&utm_medium=email&utm_campaign=ali_seeker_sl_b2c_emailing_relaxed-alertwl-buy_x_x_france_x_x_x_fr_x_email_x_x&utm_content=adbutton&utm_term=1_1",
+   "recu_le": "2026-12-29T15:49:14+00:00",
+   "id": "p-43b77cc4fae7b0",
+   "photo": "https://cdnihddipa.cloudimg.io/3/4/9/4/3494b039-697d-4c4b-b5b2-e2de46931660.jpg?ci_seal=a60e767709e9d2d6f2d25971b038f716ebcf2124&h=400&w=540",
+   "zone": false,
+   "vu_le": "2026-12-29T20:56:08.417866+00:00"
+  },
+  {
+   "source": "SeLoger",
+   "type": "Maison",
+   "titre": "4 pièces · 92 m² · 564 m²",
+   "prix": 318000,
+   "prix_m2": 3457,
+   "pieces": 4,
+   "chambres": null,
+   "surface": 92,
+   "terrain": 564,
+   "ville": "Monteux",
+   "cp": "84170",
+   "quartier": "",
+   "exclusivite": true,
+   "vendeur": "EXCLUSIVITÉ ORPI – Charmante villa de plain-pied s...",
+   "lien": "https://www.seloger.com/annonce/achat/provence-alpes-cote-d-azur/vaucluse-84/monteux-84170/262TX3PELMWE?utm_source=crm-b2c&utm_medium=email&utm_campaign=ali_seeker_sl_b2c_emailing_resend-alertwl-buy_x_x_france_x_x_x_fr_x_email_x_x&utm_content=adbutton&utm_term=3_3&ssa_id=7bf5ea5e-312f-4d5d-bb31-3535467b622d",
+   "recu_le": "2026-12-29T14:33:01+00:00",
+   "id": "p-371723214f8793",
+   "photo": "https://cdnihddipa.cloudimg.io/6/e/f/b/6efbf97f-4e34-4e96-b934-93d09967e857.jpg?ci_seal=6d0ed63c7fdf1be1dae57fae733616afe57c7f8e&h=370&w=500",
+   "zone": true,
+   "vu_le": "2026-12-29T20:56:08.417823+00:00"
+  },
   {
    "source": "Bien'ici",
    "type": "Maison",
