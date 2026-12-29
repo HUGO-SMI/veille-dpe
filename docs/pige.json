@@ -1,6 +1,6 @@
 {
  "version": 2,
- "maj": "2026-12-28T23:43:27.223371+00:00",
+ "maj": "2026-12-29T13:21:33.282424+00:00",
  "communes": [
   "Monteux",
   "Althen-des-Paluds",
@@ -12,6 +12,50 @@
   "Sarrians"
  ],
  "annonces": [
+  {
+   "source": "Bien'ici",
+   "type": "Maison",
+   "titre": "Maison 3 pièces 74 m²",
+   "prix": 249000,
+   "prix_m2": 3365,
+   "pieces": 3,
+   "chambres": null,
+   "surface": 74,
+   "terrain": null,
+   "ville": "Aubignan",
+   "cp": "84810",
+   "quartier": "",
+   "exclusivite": false,
+   "vendeur": "",
+   "lien": "https://link.bienici.com/lnk/AMYAAKxYvwYAAc28NfgAAQfGmrUAARpdxNUAAAAAAAfAswBrM7Jrpw2bcBI6QTuLnqCM2fdE6wAHYd4/7/mct5JSVqprgKNlukxtJLqA/aHR0cHM6Ly93d3cuYmllbmljaS5jb20vYW5ub25jZS9zYWZ0aS0xLTE3NDg3NjQ_ZnJvbVNhdmVkU2VhcmNoSWQ9ZDRiZWZiNTE1ZjllYjA5MWJkZWVjOWQ0ZDYzMTc3YmQ0YmJiYmMzYTkwZWVkMTVmYjY0YjVjMzBkOTgwY2ZlZiZhdF9jYW5hbD1DUk0mYXRfbWVkaXVtPWFsZXJ0ZXMmYXRfY2FtcGFpZ249c2VhcmNoX2FsZXJ0JmF0X2xpbms9Vm9pcl9Bbm5vbmNlJmF0X2lkX2NvbXB0ZT02OGUzZDg0OWYzNWVmZTAwYmViYmI3NzcmYXRfdHlwZV9lbWFpbGluZz1lbWFpbF9hdXRvJmF0X3ZhcmlhbnQ9bmV3X2Rlc2lnbiZzaWduZWRSZWNpcGllbnQ9ZXlKaGJHY2lPaUpJVXpJMU5pSXNJblI1Y0NJNklrcFhWQ0o5LmV5SmxiV0ZwYkNJNkltaDFaMjlzWVd4aGJtUmxMbk50YVVCbmJXRnBiQzVqYjIwaUxDSnBZWFFpT2pFM09UZzFOVEF4TWpOOS5yMklFVzJrZ3NJYVhrdlFCWkFKdjZ3YWVBSVU4eUR3VkFibmg5QWR3SjFJ",
+   "recu_le": "2026-12-29T13:15:23+00:00",
+   "id": "p-234234dd30ddea",
+   "photo": "https://file.bienici.com/photo/safti-1-1748764_cdn.safti.fr_bien-photo_71_48_1748764_f0d98e3b1922eb1d5f5e029fab1c186ed5e959e8_rg.jpg?width=200&height=160&fit=cover",
+   "zone": true,
+   "vu_le": "2026-12-29T13:21:33.282091+00:00"
+  },
+  {
+   "source": "Bien'ici",
+   "type": "Maison",
+   "titre": "RÉFÉRENCE : 87108094",
+   "prix": 375000,
+   "prix_m2": null,
+   "pieces": null,
+   "chambres": null,
+   "surface": null,
+   "terrain": null,
+   "ville": "Sarrians",
+   "cp": "84260",
+   "quartier": "",
+   "exclusivite": false,
+   "vendeur": "",
+   "lien": "https://link.bienici.com/lnk/AW4AAK0DT70AAAAHlwIAA623iKEAAAAA3_EAAAAAAB3WGQBrM5PXWmroLUnuTo-SuDYSkSZ5KwAHYd4/13/Mo5dqQ_qsIvPR96XH_uEEQ/aHR0cHM6Ly93d3cuYmllbmljaS5jb20vYW5ub25jZS9hcGltby04NzEwODA5ND9mcm9tU2F2ZWRTZWFyY2hJZD1kNGJlZmI1MTVmOWViMDkxYmRlZWM5ZDRkNjMxNzdiZDRiYmJiYzNhOTBlZWQxNWZiNjRiNWMzMGQ5ODBjZmVmJmF0X2NhbmFsPUNSTSZhdF9tZWRpdW09Y29tYnRvYyZhdF9jYW1wYWlnbj1ib29zdF9lbWFpbGluZ19hbGVydCZhdF9saW5rPVZvaXJfQW5ub25jZSZhdF9pZF9jb21wdGU9NjhlM2Q4NDlmMzVlZmUwMGJlYmJiNzc3JmF0X3R5cGVfZW1haWxpbmc9ZW1haWxfYXV0byZzaWduZWRSZWNpcGllbnQ9ZXlKaGJHY2lPaUpJVXpJMU5pSXNJblI1Y0NJNklrcFhWQ0o5LmV5SmxiV0ZwYkNJNkltaDFaMjlzWVd4aGJtUmxMbk50YVVCbmJXRnBiQzVqYjIwaUxDSnBZWFFpT2pFM09UZzFOREl5T1RSOS4xMFgxWTVCMTZGaWJvbG90MHBUcmZ6c04ySGJQemxQaWNyXzR1QzRDRE5J",
+   "recu_le": "2026-12-29T11:04:54+00:00",
+   "id": "p-aa62983b676907",
+   "photo": "https://file.bienici.com/photo/apimo-87108094_media.apimo.pro_cache_67e1e3a31ffacf2329d47c59ab889002_a00bc1d70b_1920-original.jpg?width=200&height=160&fit=cover",
+   "zone": true,
+   "vu_le": "2026-12-29T13:21:33.282057+00:00"
+  },
   {
    "source": "SeLoger",
    "type": "Appartement",
