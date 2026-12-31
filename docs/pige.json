@@ -1,6 +1,6 @@
 {
  "version": 2,
- "maj": "2026-12-31T12:55:07.884427+00:00",
+ "maj": "2026-12-31T20:26:41.447981+00:00",
  "communes": [
   "Monteux",
   "Althen-des-Paluds",
@@ -12,6 +12,28 @@
   "Sarrians"
  ],
  "annonces": [
+  {
+   "source": "SeLoger",
+   "type": "Maison",
+   "titre": "Maison Comptemporaine",
+   "prix": 359800,
+   "prix_m2": 2744,
+   "pieces": 6,
+   "chambres": null,
+   "surface": 131,
+   "terrain": 285,
+   "ville": "Monteux",
+   "cp": "84170",
+   "quartier": "",
+   "exclusivite": false,
+   "vendeur": "",
+   "lien": "https://www.seloger.com/annonce/achat/provence-alpes-cote-d-azur/vaucluse-84/monteux-84170/26FZ96236TMI?utm_source=crm-b2c&utm_medium=email&utm_campaign=ali_seeker_sl_b2c_emailing_exclusive-alertwl-buy_x_x_france_x_x_x_fr_x_email_x_x&utm_content=adbutton",
+   "recu_le": "2026-12-31T14:27:14+00:00",
+   "id": "p-cfa1ac00216daa",
+   "photo": "https://cdnihddipa.cloudimg.io/3/7/d/4/37d4150f-7337-482b-b906-88d75ca6de31.jpg?ci_seal=0ac62461bef1455c1589f88da19d9c2551f71ada&h=400&w=540",
+   "zone": true,
+   "vu_le": "2026-12-31T20:26:41.447541+00:00"
+  },
   {
    "source": "SeLoger",
    "type": "Maison",
