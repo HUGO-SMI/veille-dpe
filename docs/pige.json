@@ -1,6 +1,6 @@
 {
  "version": 2,
- "maj": "2027-01-01T20:59:45.528145+00:00",
+ "maj": "2027-01-02T11:59:21.390314+00:00",
  "communes": [
   "Monteux",
   "Althen-des-Paluds",
@@ -12,6 +12,28 @@
   "Sarrians"
  ],
  "annonces": [
+  {
+   "source": "SeLoger",
+   "type": "Maison",
+   "titre": "CARPENTRAS MAISON D'ARCHITECTE SUR 1500M² DE TERRA...",
+   "prix": 471600,
+   "prix_m2": 3250,
+   "pieces": 6,
+   "chambres": null,
+   "surface": 145,
+   "terrain": null,
+   "ville": "Carpentras",
+   "cp": "84200",
+   "quartier": "",
+   "exclusivite": false,
+   "vendeur": "",
+   "lien": "https://www.seloger.com/annonce/achat/provence-alpes-cote-d-azur/vaucluse-84/carpentras-84200/265K57D1LJVW?utm_source=crm-b2c&utm_medium=email&utm_campaign=ali_seeker_sl_b2c_emailing_relaxed-alertwl-buy_x_x_france_x_x_x_fr_x_email_x_x&utm_content=adbutton&utm_term=1_1",
+   "recu_le": "2027-01-02T06:41:34+00:00",
+   "id": "p-6a98dedf3b4312",
+   "photo": "https://cdnihddipa.cloudimg.io/c/b/b/1/cbb16327-4920-4abb-86fa-6ad03d348f7c.jpg?ci_seal=1c172fa4ecb17e3da9f35a13067ebfff6c830ead&h=400&w=540",
+   "zone": false,
+   "vu_le": "2027-01-02T11:59:21.390074+00:00"
+  },
   {
    "source": "Bien'ici",
    "type": "Maison",
