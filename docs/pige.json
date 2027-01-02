@@ -1,6 +1,6 @@
 {
  "version": 2,
- "maj": "2027-01-02T11:59:21.390314+00:00",
+ "maj": "2027-01-02T18:12:28.467977+00:00",
  "communes": [
   "Monteux",
   "Althen-des-Paluds",
@@ -12,6 +12,28 @@
   "Sarrians"
  ],
  "annonces": [
+  {
+   "source": "Bien'ici",
+   "type": "Appartement",
+   "titre": "Studio 45 m²",
+   "prix": 99500,
+   "prix_m2": 2211,
+   "pieces": null,
+   "chambres": null,
+   "surface": 45,
+   "terrain": null,
+   "ville": "Sarrians",
+   "cp": "84260",
+   "quartier": "",
+   "exclusivite": true,
+   "vendeur": "",
+   "lien": "https://link.bienici.com/lnk/AXAAAK1Uz6cAAc28NfgAAQfGmrUAARpdxNUAAAAAAAfAswBrOQeX-sLHkzVgTh-KLaU3znDYbQAHYd4/7/PQyVZqPPjRD0Y6TtJESAig/aHR0cHM6Ly93d3cuYmllbmljaS5jb20vYW5ub25jZS9pYWQtZnJhbmNlLTIxODcxNTI_ZnJvbVNhdmVkU2VhcmNoSWQ9ZDRiZWZiNTE1ZjllYjA5MWJkZWVjOWQ0ZDYzMTc3YmQ0YmJiYmMzYTkwZWVkMTVmYjY0YjVjMzBkOTgwY2ZlZiZhdF9jYW5hbD1DUk0mYXRfbWVkaXVtPWFsZXJ0ZXMmYXRfY2FtcGFpZ249c2VhcmNoX2FsZXJ0JmF0X2xpbms9Vm9pcl9Bbm5vbmNlJmF0X2lkX2NvbXB0ZT02OGUzZDg0OWYzNWVmZTAwYmViYmI3NzcmYXRfdHlwZV9lbWFpbGluZz1lbWFpbF9hdXRvJmF0X3ZhcmlhbnQ9bmV3X2Rlc2lnbiZzaWduZWRSZWNpcGllbnQ9ZXlKaGJHY2lPaUpJVXpJMU5pSXNJblI1Y0NJNklrcFhWQ0o5LmV5SmxiV0ZwYkNJNkltaDFaMjlzWVd4aGJtUmxMbk50YVVCbmJXRnBiQzVqYjIwaUxDSnBZWFFpT2pFM09UZzRPVGsyTURkOS5SYnFqWXVFeVpQc3g4dU9YZ1h3SlgyWC1wRGVYWUpoR3dWMi1MYTJ3YkU0",
+   "recu_le": "2027-01-02T14:20:07+00:00",
+   "id": "p-a974cff469b762",
+   "photo": "https://file.bienici.com/photo/iad-france-2187152_images.playiad.com_property_broadcast_2027_01_02_01a2d67503bc9e9299b8e2fe36ab00a4.jpg?width=200&height=160&fit=cover",
+   "zone": true,
+   "vu_le": "2027-01-02T18:12:28.467712+00:00"
+  },
   {
    "source": "SeLoger",
    "type": "Maison",
@@ -3123,7 +3145,7 @@
    "pieces": 7,
    "chambres": null,
    "surface": 260,
-   "terrain": null,
+   "terrain": 175,
    "ville": "Monteux",
    "cp": "84170",
    "quartier": "",
